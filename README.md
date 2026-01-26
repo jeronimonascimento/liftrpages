@@ -1,54 +1,56 @@
-<header>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Overapp – Workout Tracker</title>
+  <meta name="description" content="Overapp is a workout tracking app to manage workouts and track progress." />
+  <style>
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif; background:#0f172a; color:#e5e7eb }
+    .container { max-width:960px; margin:0 auto; padding:40px 20px }
+    header { text-align:center; margin-bottom:48px }
+    h1 { font-size:2.5rem }
+    .subtitle { color:#cbd5f5; font-size:1.2rem }
+    .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; margin:48px 0 }
+    .card { background:#020617; border-radius:16px; padding:24px }
+    footer { border-top:1px solid #1e293b; padding-top:24px; text-align:center; color:#94a3b8 }
+    a { color:#38bdf8; text-decoration:none }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Overapp</h1>
+    <p class="subtitle">Workout tracking. Progress made simple.</p>
+    <p class="subtitle" lang="pt-BR">Controle seus treinos e acompanhe sua evolução.</p>
+  </header>
 
-<!--
-  <<< Author notes: Course header >>>
-  Include a 1280×640 image, course title in sentence case, and a concise description in emphasis.
-  In your repository settings: enable template repository, add your 1280×640 social image, auto delete head branches.
-  Add your open source license, GitHub uses MIT license.
--->
+  <section class="features">
+    <div class="card">
+      <h3>🏋️ Workouts</h3>
+      <p>Create and manage workout routines.</p>
+      <p lang="pt-BR">Crie e gerencie fichas de treino.</p>
+    </div>
+    <div class="card">
+      <h3>📊 Progress</h3>
+      <p>Track weights, reps and body metrics.</p>
+      <p lang="pt-BR">Registre cargas e métricas corporais.</p>
+    </div>
+    <div class="card">
+      <h3>☁️ iCloud Sync</h3>
+      <p>Securely synced using Apple iCloud.</p>
+      <p lang="pt-BR">Sincronização segura via iCloud.</p>
+    </div>
+  </section>
 
-# GitHub Pages
-
-_Create a site or blog from your GitHub repositories with GitHub Pages._
-
-</header>
-
-<!--
-  <<< Author notes: Step 1 >>>
-  Choose 3-5 steps for your course.
-  The first step is always the hardest, so pick something easy!
-  Link to docs.github.com for further explanations.
-  Encourage users to open new tabs for steps!
--->
-
-## Step 1: Enable GitHub Pages
-
-_Welcome to GitHub Pages and Jekyll :tada:!_
-
-The first step is to enable GitHub Pages on this [repository](https://docs.github.com/en/get-started/quickstart/github-glossary#repository). When you enable GitHub Pages on a repository, GitHub takes the content that's on the main branch and publishes a website based on its contents.
-
-### :keyboard: Activity: Enable GitHub Pages
-
-1. Open a new browser tab, and work on the steps in your second tab while you read the instructions in this tab.
-1. Under your repository name, click **Settings**.
-1. Click **Pages** in the **Code and automation** section.
-1. Ensure "Deploy from a branch" is selected from the **Source** drop-down menu, and then select `main` from the **Branch** drop-down menu.
-1. Click the **Save** button.
-1. Wait about _one minute_ then refresh this page (the one you're following instructions from). [GitHub Actions](https://docs.github.com/en/actions) will automatically update to the next step.
-   > Turning on GitHub Pages creates a deployment of your repository. GitHub Actions may take up to a minute to respond while waiting for the deployment. Future steps will be about 20 seconds; this step is slower.
-   > **Note**: In the **Pages** of **Settings**, the **Visit site** button will appear at the top. Click the button to see your GitHub Pages site.
-
-<footer>
-
-<!--
-  <<< Author notes: Footer >>>
-  Add a link to get support, GitHub status page, code of conduct, license link.
--->
-
----
-
-Get help: [Post in our discussion board](https://github.com/orgs/skills/discussions/categories/github-pages) &bull; [Review the GitHub status page](https://www.githubstatus.com/)
-
-&copy; 2023 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
-</footer>
+  <footer>
+    <a href="privacy-policy.html">Privacy Policy</a> ·
+    <a href="terms-of-use.html">Terms of Use</a><br/>
+    <span lang="pt-BR">
+      <a href="privacy-policy.html">Política de Privacidade</a> ·
+      <a href="terms-of-use.html">Termos de Uso</a>
+    </span>
+  </footer>
+</div>
+</body>
+</html>
