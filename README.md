@@ -1,47 +1,38 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Overapp – Workout Tracker</title>
-  <meta name="description" content="Overapp is a workout tracking app to manage workouts and track progress." />
-  <style>
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif; background:#0f172a; color:#e5e7eb }
-    .container { max-width:960px; margin:0 auto; padding:40px 20px }
-    header { text-align:center; margin-bottom:48px }
-    h1 { font-size:2.5rem }
-    .subtitle { color:#cbd5f5; font-size:1.2rem }
-    .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; margin:48px 0 }
-    .card { background:#020617; border-radius:16px; padding:24px }
-    footer { border-top:1px solid #1e293b; padding-top:24px; text-align:center; color:#94a3b8 }
-    a { color:#38bdf8; text-decoration:none }
-  </style>
-</head>
-<body>
-<div class="container">
   <header>
     <h1>Overapp</h1>
     <p class="subtitle">Workout tracking. Progress made simple.</p>
     <p class="subtitle" lang="pt-BR">Controle seus treinos e acompanhe sua evolução.</p>
   </header>
 
-  <section class="features">
-    <div class="card">
-      <h3>🏋️ Workouts</h3>
-      <p>Create and manage workout routines.</p>
-      <p lang="pt-BR">Crie e gerencie fichas de treino.</p>
-    </div>
-    <div class="card">
-      <h3>📊 Progress</h3>
-      <p>Track weights, reps and body metrics.</p>
-      <p lang="pt-BR">Registre cargas e métricas corporais.</p>
-    </div>
-    <div class="card">
-      <h3>☁️ iCloud Sync</h3>
-      <p>Securely synced using Apple iCloud.</p>
-      <p lang="pt-BR">Sincronização segura via iCloud.</p>
-    </div>
-  </section>
+<!--
+  <<< Author notes: Step 2 >>>
+  Start this step by acknowledging the previous step.
+  Define terms and link to docs.github.com.
+  Historic note: previous version checked for empty pull request, changed to the correct theme `minima`.
+-->
+
+## Step 2: Configure your site
+
+_You turned on GitHub Pages! :tada:_
+
+We'll work in a branch, `my-pages`, that I created for you to get this site looking great. :sparkle:
+
+Jekyll uses a file titled `_config.yml` to store settings for your site, your theme, and reusable content like your site title and GitHub handle. You can check out the `_config.yml` file on the **Code** tab of your repository.
+
+We need to use a blog-ready theme. For this activity, we will use a theme named "minima".
+
+### :keyboard: Activity: Configure your site
+
+1. Browse to the `_config.yml` file in the `my-pages` branch.
+1. In the upper right corner, open the file editor.
+1. Add a `theme:` set to **minima** so it shows in the `_config.yml` file as below:
+   ```yml
+   theme: minima
+   ```
+1. (optional) You can modify the other configuration variables such as `title:`, `author:`, and `description:` to further customize your site.
+1. Commit your changes.
+1. (optional) Create a pull request to view all the changes you'll make throughout this course. Click the **Pull Requests** tab, click **New pull request**, set `base: main` and `compare:my-pages`.
+1. Wait about 20 seconds then refresh this page (the one you're following instructions from). [GitHub Actions](https://docs.github.com/en/actions) will automatically update to the next step.
 
   <footer>
     <a href="privacy-policy.html">Privacy Policy</a> ·
@@ -51,6 +42,3 @@
       <a href="terms-of-use.html">Termos de Uso</a>
     </span>
   </footer>
-</div>
-</body>
-</html>
